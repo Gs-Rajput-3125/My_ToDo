@@ -11,12 +11,16 @@
 <body>
     <h1>My To-Do List</h1>
     <input type="text" placeholder="Enter your task..." id="taskInput">
+    <input type="date" id="dueDateInput">
     <button id="addTaskButton">Add Task</button>
     <div>
         <button id="all">All</button>
         <button id="active">Active</button>
         <button id="completed">Completed</button>
     </div>
+    <button id="clearCompletedButton" type="button">Clear Completed</button>
+    <p id="taskSummary" class="task-summary"></p>
+    <p id="lastUpdated" class="last-updated"></p>
     <ul id="taskList"></ul>
     <script src="app.js"></script>
 </body>

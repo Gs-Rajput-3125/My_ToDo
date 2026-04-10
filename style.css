@@ -28,6 +28,30 @@ li.completed {
     text-decoration: line-through;
 }
 
+li.empty-state {
+    text-align: center;
+    color: #666;
+    background-color: #eef3ff;
+    border: 1px dashed #b7c8ff;
+}
+
+.due-date {
+    font-style: italic;
+    color: #444;
+    margin-left: 8px;
+}
+
+li.overdue .due-date {
+    color: #b42318;
+    font-weight: 600;
+}
+
+.no-due-date {
+    color: #777;
+    margin-left: 8px;
+    font-size: 0.92rem;
+}
+
 button {
     background-color: #007BFF;
     color: white;
@@ -41,6 +65,22 @@ button:hover {
     background-color: #0056b3;
 }
 
+#clearCompletedButton {
+    display: block;
+    margin: 14px auto 0;
+    background-color: #ef4444;
+}
+
+#clearCompletedButton:hover {
+    background-color: #dc2626;
+}
+
+#clearCompletedButton:disabled {
+    background-color: #fca5a5;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
 input[type="text"] {
     padding: 10px;
     width: 80%;
@@ -52,6 +92,25 @@ input[type="text"] {
 div {
     text-align: center;
     margin-top: 20px;
+}
+
+.task-summary {
+    text-align: center;
+    color: #2b2b2b;
+    font-size: 0.95rem;
+    margin: 12px 0;
+}
+
+.task-summary.has-overdue {
+    color: #9a3412;
+    font-weight: 600;
+}
+
+.last-updated {
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.88rem;
+    margin: 0 0 12px;
 }
 
 button#all.active,
